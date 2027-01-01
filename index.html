@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Twelve gifts for 2027</title>
+<meta name="description" content="Twelve little gifts, one for every month.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600&family=Kalam:wght@400;700&display=swap">
+<style>
+:root{--wine:#4d0524;--rani:#c9184f;--deep:#9c0f3d;--peach:#ffd0b0;--cream:#fff3e6;--gold:#ffb627}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:var(--rani);color:var(--wine);font:400 17px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6.4vw,68px)}h2{font-size:clamp(32px,4.6vw,48px)}
+p{margin:0}
+.band{padding:clamp(40px,6vw,80px) max(5vw,18px)}
+.in{max-width:1160px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border:0;border-radius:99px;background:var(--rani);color:#fff;font:600 17px Mukta,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--deep)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.hero{background:linear-gradient(#ffb48f,#ffd9b8 62%,#ffe9d3);position:relative;overflow:hidden;padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center;position:relative}
+.hero p{font-size:clamp(20px,2.4vw,25px);line-height:1.4;margin:18px 0 28px;max-width:24em}
+.scene{position:relative;align-self:end;aspect-ratio:1/1.08;max-width:520px;width:100%;justify-self:center}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.scene .pol{position:absolute;left:25%;top:1%;width:50%;transform:rotate(-5deg)}
+.pol{background:#fffaf3;padding:4% 4% 0;box-shadow:0 10px 24px #4d052440;margin:0}
+.pol img{display:block;width:100%;aspect-ratio:1/1.08;object-fit:cover}
+.pol figcaption{font:700 clamp(17px,2vw,22px)/1.2 Kalam,cursive;text-align:center;padding:10px 4px 14px;color:var(--deep)}
+.fl{animation:fl 5s ease-in-out infinite alternate}.fl.b{animation-delay:-2.5s}
+@keyframes fl{to{transform:translateY(-14px)}}
+
+.letter{background:#ffe9d3}
+.letter .in{max-width:760px}
+.note{font:400 clamp(19px,2.3vw,23px)/1.65 Kalam,cursive;margin-top:22px}
+.note p+p{margin-top:14px}
+
+.gifts{color:#fff}
+.top{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:end;justify-content:space-between}
+.top p{margin-top:8px;max-width:34em}
+.meter{width:min(280px,100%)}
+.meter span{display:block;font-weight:600}
+.bar{height:12px;border-radius:9px;background:var(--deep);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:var(--gold);border-radius:9px;transition:width .6s}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px clamp(14px,2.6vw,34px);margin-top:36px}
+.box{background:none;border:0;padding:0;color:inherit;font:400 clamp(20px,2.3vw,26px)/1.2 "Rozha One",serif;cursor:pointer;border-radius:14px}
+.box svg{display:block;width:100%;overflow:visible}
+.box small{display:block;font:400 15px/1.4 Mukta,sans-serif;color:#ffe1d0}
+.lid{transform-box:fill-box;transform-origin:10% 100%;transition:transform .35s}
+.box:hover .lid,.box.open .lid{transform:translateY(-7px) rotate(-7deg)}
+.box:active{transform:scale(.97)}
+.peek{opacity:0;transition:opacity .4s}.box.open .peek{opacity:1}
+
+.last{background:var(--wine);color:var(--cream)}
+.last .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center}
+.last p{margin:16px 0 24px;max-width:32em}
+.last .pic{max-width:330px;width:100%;justify-self:center}
+.last video{display:block;width:100%;aspect-ratio:9/16;border-radius:18px;background:#000}
+.last .btn[disabled]{background:#7a2344;cursor:not-allowed}
+footer{background:var(--wine);color:#ffd9c4;padding:0 18px 44px;text-align:center}
+footer b{display:block;font:400 clamp(26px,4vw,38px)/1.2 "Rozha One",serif;color:var(--gold)}
+
+dialog{border:0;padding:0;margin:auto;width:min(440px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:24px;background:var(--cream);color:var(--wine);overflow:hidden auto}
+dialog::backdrop{background:#4d0524d9}
+.rev{padding:22px 22px 26px;text-align:center}
+.rev h2{font-size:34px}
+.rev .pol{width:min(270px,76%);margin:16px auto 18px;transform:rotate(-3deg);padding:10px 10px 0}
+.rev .pol figcaption{font-size:20px}
+.rev .say{font:400 19px/1.5 Kalam,cursive}
+.x{position:absolute;right:10px;top:10px;width:44px;height:44px;border:0;border-radius:50%;background:#ffdcc4;color:var(--wine);font:600 26px/1 Mukta;cursor:pointer;z-index:3}
+.song{display:flex;gap:14px;align-items:center;text-align:left;background:var(--peach);border-radius:16px;padding:12px 14px;margin:18px 0}
+.song b{display:block;line-height:1.3}.song span{font-size:15px;line-height:1.3;display:block}
+.song div{flex:1}
+.song button,.disc{flex:none;width:54px;height:54px;border-radius:50%;border:0;background:var(--rani);display:grid;place-items:center;cursor:pointer}
+.song .disc{cursor:default;display:grid}
+.song svg{width:26px;height:26px;fill:#fff}
+.tl{height:6px;border-radius:6px;background:#fff8;margin-top:8px;overflow:hidden}.tl i{display:block;height:100%;width:0;background:var(--rani)}
+.cover{position:absolute;inset:0;z-index:2;display:grid;place-items:center;background:var(--peach);animation:gone .5s 1.25s forwards;pointer-events:none}
+.cover svg{width:62%;overflow:visible;animation:shake .7s}
+.cover .lid{animation:off .8s .65s cubic-bezier(.3,.1,.5,1) forwards}
+@keyframes shake{20%,60%{transform:rotate(-4deg)}40%,80%{transform:rotate(4deg)}}
+@keyframes off{to{transform:translate(70px,-300px) rotate(50deg);opacity:0}}
+@keyframes gone{to{opacity:0;visibility:hidden}}
+.h{position:fixed;z-index:9;pointer-events:none;width:24px;height:24px;left:50%;top:48%;animation:fly 1.7s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+@media(max-width:760px){
+ .hero .in,.last .in{grid-template-columns:minmax(0,1fr)}
+ .hero{padding-top:44px}.scene{max-width:370px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 14px}
+}
+@media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.cover{display:none}}
+</style>
+</head>
+<body>
+
+<header class="hero band">
+ <div class="in">
+  <div>
+   <h1>I am sorry for all the things.</h1>
+   <p>But this 2027 will be your best year. I made you twelve gifts, one for every month, with a piece of a song in each.</p>
+   <a class="btn" href="#gifts">Open your gifts</a>
+  </div>
+  <div class="scene">
+   <svg viewBox="0 0 500 540" aria-hidden="true">
+    <circle cx="250" cy="260" r="225" fill="#ff9a76" opacity=".55"/><circle cx="250" cy="260" r="165" fill="#ffc46b" opacity=".6"/>
+   </svg>
+   <figure class="pol"><img src="img/13.jpg" alt="Two people walking away hand in hand under a blue umbrella"><figcaption>hum</figcaption></figure>
+   <svg viewBox="0 0 500 540" aria-hidden="true">
+    <defs><linearGradient id="bx" x1="0" x2="1"><stop stop-color="#e0295f"/><stop offset="1" stop-color="#a90f42"/></linearGradient></defs>
+    <ellipse cx="250" cy="534" rx="215" ry="14" fill="#4d0524" opacity=".18"/>
+    <path d="M72 345h356v183q0 10-10 10H82q-10 0-10-10z" fill="url(#bx)"/>
+    <path d="M72 345h356v22H72z" fill="#4d0524" opacity=".25"/>
+    <path d="M222 345h56v193h-56z" fill="#ffb627"/><path d="M264 345h14v193h-14z" fill="#e08f0c"/>
+    <g fill="#ffd0b0"><path id="ht" d="M145 440c-20-15-28-25-28-37 0-9 6-15 14-15 6 0 11 3 14 9 3-6 8-9 14-9 8 0 14 6 14 15 0 12-8 22-28 37z"/><use href="#ht" x="208"/></g>
+    <path d="M222 345c-46-46-112-30-94 2 12 20 62 12 94-2zM278 345c46-46 112-30 94 2-12 20-62 12-94-2z" fill="#ffb627"/>
+    <path d="M222 345c-30-20-60-22-66-8 6 12 40 10 66 8zM278 345c30-20 60-22 66-8-6 12-40 10-66 8z" fill="#c97b06"/>
+    <rect x="218" y="326" width="64" height="38" rx="12" fill="#ffcb5c"/>
+    <g class="fl" fill="#c9184f"><use href="#ht" x="-80" y="-250"/><use href="#ht" x="300" y="-180"/></g>
+    <g class="fl b" fill="#fff3e6"><use href="#ht" x="-45" y="-130"/><use href="#ht" x="255" y="-330"/></g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<section class="letter band"><div class="in">
+ <h2>Before you open anything</h2>
+ <div class="note">
+  <p>I am sorry. For the times I hurt you, for the times I didn't listen, and for every time you needed me and I got it wrong.</p>
+  <p>I can't change those days. I can change how I show up from today.</p>
+  <p>So here is a whole year, wrapped. Whenever you miss us, open a month.</p>
+ </div>
+</div></section>
+
+<main class="gifts band" id="gifts"><div class="in">
+ <div class="top">
+  <div><h2>Your 2027, in twelve boxes</h2><p>Turn your sound on and tap any month.</p></div>
+  <div class="meter"><span id="count" aria-live="polite">0 of 12 opened</span><div class="bar"><i id="fill"></i></div></div>
+ </div>
+ <div class="grid" id="grid"></div>
+</div></main>
+
+<section class="last band" id="last"><div class="in">
+ <div>
+  <h2 id="lt">One last surprise</h2>
+  <p id="lp">It unlocks when all twelve boxes are open. This one is the whole of our 2026.</p>
+  <button class="btn" id="lb" disabled>12 gifts to go</button>
+ </div>
+ <div class="pic" id="pic"></div>
+</div></section>
+<footer><b>Hamari kahani likhi hui hai.</b>Happy new year. Yours, always.</footer>
+
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+
+<script src="songs.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const M=[ // month, box, shade, ribbon, pattern, photo position, polaroid words, note
+ ['January','#ffb627','#e08f0c','#4d0524','dot','50% 35%','new sun','A new year, and my first wish in it is you, smiling like this.'],
+ ['February','#ff7f8f','#e0566c','#fff3e6','heart','40% 50%','us','The month of love is too short for how much I have for you.'],
+ ['March','#ffd0b0','#f3a97d','#7d1b6b','line','55% 50%','river light','May this month be as calm as you look when the light finds you.'],
+ ['April','#7d1b6b','#5c0f4e','#ffb627','dot','45% 50%','pure joy','This laugh. I want to be the reason for it, never the reason it stops.'],
+ ['May','#ff8a4c','#e0662a','#fff3e6','line','92% 30%','ek dua','Your birthday month. Close your eyes and make a wish. Mine is already you.'],
+ ['June','#fff3e6','#f0d3bb','#4d0524','heart','50% 60%','splash','I am floating right now.'],
+ ['July','#ffb627','#e08f0c','#7d1b6b','line','50% 75%','hum dono','Rain or sun, one umbrella, and you beside me. That is all I want.'],
+ ['August','#4d0524','#360217','#ff7f8f','dot','76% 50%','midnight breeze','Even the night looks better with you in it.'],
+ ['September','#ff7f8f','#e0566c','#ffcb5c','line','50% 50%','tum aur main','Side by side. That is the only plan I have.'],
+ ['October','#ffd0b0','#f3a97d','#7d1b6b','heart','50% 22%','bas hum','Every silly face, every random afternoon. I would live this day with you again.'],
+ ['November','#7d1b6b','#5c0f4e','#ffd0b0','dot','50% 42%','yeh hansi','If you ever doubt how loved you are, come back to this box.'],
+ ['December','#ff8a4c','#e0662a','#ffcb5c','heart','50% 35%','that face','The last box of the year, and this face is still my favourite thing in it.']];
+const H='M0 9C-7 4-10 0-10-4c0-3 2-5 5-5 2 0 4 1 5 3 1-2 3-3 5-3 3 0 5 2 5 5 0 4-3 8-10 13z';
+const pat=(p,c)=>[[38,98],[62,126],[38,154],[162,98],[138,126],[162,154]].map(([x,y])=>p=='dot'?`<circle cx="${x}" cy="${y}" r="6" fill="${c}"/>`:p=='heart'?`<path transform="translate(${x} ${y})" d="${H}" fill="${c}"/>`:`<path d="M${x>100?118:20} ${y}h62" stroke="${c}" stroke-width="5"/>`).join('');
+const gift=([m,a,b,r,p])=>`<svg viewBox="0 0 200 190" aria-hidden="true">
+ <ellipse cx="100" cy="182" rx="92" ry="7" fill="#4d0524" opacity=".3"/>
+ <g class="peek"><path transform="translate(70 52) scale(1.7) rotate(-14)" d="${H}" fill="#fff3e6"/><path transform="translate(128 46) scale(1.3) rotate(16)" d="${H}" fill="#ffcb5c"/></g>
+ <path d="M18 74h164v100q0 8-8 8H26q-8 0-8-8z" fill="${a}"/><path d="M150 74h32v100q0 8-8 8h-24z" fill="${b}" opacity=".55"/>
+ <g opacity=".75">${pat(p,r)}</g><path d="M86 74h28v108H86z" fill="${r}"/><path d="M18 74h164v9H18z" fill="#4d0524" opacity=".22"/>
+ <g class="lid"><rect x="10" y="50" width="180" height="27" rx="5" fill="${a}"/><path d="M152 50h33q5 0 5 5v17q0 5-5 5h-33z" fill="${b}" opacity=".55"/><path d="M86 50h28v27H86z" fill="${r}"/>
+ <path d="M96 50C78 18 40 20 46 38c4 12 30 14 50 12zM104 50c18-32 56-30 50-12-4 12-30 14-50 12z" fill="${r}"/><path d="M94 48c-12-14-32-16-34-9 2 7 18 10 34 9zM106 48c12-14 32-16 34-9-2 7-18 10-34 9z" fill="#4d0524" opacity=".28"/><rect x="90" y="37" width="20" height="17" rx="6" fill="${r}"/></g></svg>`;
+const KEY='gifts2027';let got=new Set();
+try{got=new Set(JSON.parse(localStorage.getItem(KEY)||'[]').filter(n=>n>=0&&n<12))}catch{}
+$('grid').innerHTML=M.map((g,i)=>`<button class="box" id="box${i}" data-i="${i}">${gift(g)}<span>${g[0]}</span><small></small></button>`).join('');
+const poster=()=>{$('pic').innerHTML=gift(['','#c9184f','#9c0f3d','#ffb627','heart'])};
+let done=false;poster();
+function paint(){
+ M.forEach((g,i)=>{const b=$('box'+i),o=got.has(i);b.classList.toggle('open',o);b.querySelector('small').textContent=o?'Opened, play it again':'Tap to open'});
+ const n=got.size,l=12-n;$('count').textContent=`${n} of 12 opened`;$('fill').style.width=n/12*100+'%';
+ if(l){$('lb').textContent=l==1?'1 gift to go':`${l} gifts to go`}
+ else if(!done){done=true;$('lb').disabled=false;$('lb').textContent='Play our 2026';$('lt').textContent='You opened them all';$('lp').textContent='This is the last one. Our whole 2026, and the reason I know 2027 is ours.'}
+}
+paint();
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function hearts(n){if(RM)return;const c=['#c9184f','#ffb627','#ff7f8f','#fff3e6'];const host=$('dlg').open?$('dlg'):document.body;
+ for(let i=0;i<n;i++){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','-12 -12 24 24');s.setAttribute('class','h');
+  s.innerHTML=`<path d="${H}" fill="${c[i%4]}"/>`;const a=Math.random()*6.28,d=130+Math.random()*260;
+  s.style.cssText=`--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d-90}px;--r:${Math.random()*300-150}deg`;host.append(s);setTimeout(()=>s.remove(),1800)}}
+let ac;function chime(){try{ac=ac||new AudioContext();ac.resume();[659,784,988,1319].forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+.6+i*.11;
+ o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.12,t+.01);g.gain.exponentialRampToValueAtTime(.001,t+.9);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+1)})}catch{}}
+const au=new Audio(),dlg=$('dlg');
+const PL='<svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>',PA='<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+const icon=()=>{const b=$('pp');if(b){b.innerHTML=au.paused?PL:PA;b.setAttribute('aria-label',au.paused?'Play song':'Pause song')}};
+au.onplay=au.onpause=au.onended=icon;
+au.ontimeupdate=()=>{const t=$('tl');if(t&&au.duration)t.style.width=au.currentTime/au.duration*100+'%'};
+au.onerror=()=>{const t=$('ss');if(t)t.textContent='This song could not load. Close the box and try again.'};
+function open(i){
+ const g=M[i],s=SONGS[i]||{},n=String(i+1).padStart(2,'0');au.pause();
+ dlg.innerHTML=`<div class="cover">${gift(g)}</div><button class="x" id="cl" aria-label="Close gift">×</button><div class="rev"><h2 id="dt">${g[0]}</h2>
+ <figure class="pol"${[1,8].includes(i)?' style="width:96%"':''}><img src="img/${n}.jpg" alt="A photo from our 2026" style="object-position:${g[5]}${[1,8].includes(i)?';aspect-ratio:3/2':''}"><figcaption>${g[6]}</figcaption></figure>
+ <p class="say">${g[7]}</p>
+ <div class="song">${s.file?`<button id="pp">${PL}</button><div><b>${esc(s.title||'Your song')}</b><span id="ss">${esc(s.artist||'')}</span><div class="tl"><i id="tl"></i></div></div>`:`<span class="disc"><svg viewBox="0 0 24 24"><path d="M9 5l11-2.500V7L11 9v9H9z"/><path d="M18 5h2v11h-2z"/><ellipse cx="7.500" cy="18" rx="3.500" ry="2.800"/><ellipse cx="16.500" cy="16" rx="3.500" ry="2.800"/></svg></span><div><b>${g[0]}'s song</b><span>On its way to this box.</span></div>`}</div>
+ <button class="btn" id="nx">${i<11?'Next: '+M[i+1][0]:'Done'}</button></div>`;
+ if(!dlg.open)dlg.showModal();dlg.scrollTop=0;
+ $('cl').onclick=()=>dlg.close();
+ $('nx').onclick=()=>i<11?open(i+1):dlg.close();
+ if(s.file){au.src=s.file;$('pp').onclick=()=>au.paused?au.play().catch(()=>{}):au.pause();au.play().catch(icon)}else chime();
+ setTimeout(()=>hearts(26),RM?0:750);
+ got.add(i);try{localStorage.setItem(KEY,JSON.stringify([...got]))}catch{}paint();
+}
+$('grid').onclick=e=>{const b=e.target.closest('.box');if(b)open(+b.dataset.i)};
+dlg.onclose=()=>{au.pause();if(done&&!dlg.dataset.end){dlg.dataset.end=1;$('last').scrollIntoView()}};
+dlg.onclick=e=>{if(e.target==dlg)dlg.close()};
+$('lb').onclick=()=>{$('pic').innerHTML='<video controls playsinline src="reel.mp4"></video>';$('pic').firstChild.play().catch(()=>{});$('pic').scrollIntoView({block:'center'});hearts(40)};
+}
+</script>
+</body>
+</html>
